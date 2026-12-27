@@ -1,0 +1,9 @@
+{
+  "/projects/[id]/gaps/page": "app/projects/[id]/gaps/page.js",
+  "/projects/[id]/dashboard/page": "app/projects/[id]/dashboard/page.js",
+  "/projects/[id]/citations/page": "app/projects/[id]/citations/page.js",
+  "/projects/[id]/compare/page": "app/projects/[id]/compare/page.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/projects/new/page": "app/projects/new/page.js",
+  "/projects/[id]/roadmap/page": "app/projects/[id]/roadmap/page.js"
+}
